@@ -11,5 +11,13 @@ This repository is an index to all the research artifacts of our EuroSys paper. 
 If you find this artifact to be useful for your research, please consider citing:
 
 ```
-[BibTeX coming soon]
+@misc{qian2025csnake,
+      title={CSnake: Detecting Self-Sustaining Cascading Failure via Causal Stitching of Fault Propagations}, 
+      author={Shangshu Qian and Lin Tan and Yongle Zhang},
+      year={2025},
+      eprint={2509.26529},
+      archivePrefix={arXiv},
+      primaryClass={cs.DC},
+      url={https://arxiv.org/abs/2509.26529}, 
+}
 ```
