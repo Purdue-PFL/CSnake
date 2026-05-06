@@ -11,13 +11,20 @@ This repository is an index to all the research artifacts of our EuroSys paper. 
 If you find this artifact to be useful for your research, please consider citing:
 
 ```
-@misc{qian2025csnake,
-      title={CSnake: Detecting Self-Sustaining Cascading Failure via Causal Stitching of Fault Propagations}, 
-      author={Shangshu Qian and Lin Tan and Yongle Zhang},
-      year={2025},
-      eprint={2509.26529},
-      archivePrefix={arXiv},
-      primaryClass={cs.DC},
-      url={https://arxiv.org/abs/2509.26529}, 
+@inproceedings{qian2026csnake,
+      author = {Qian, Shangshu and Tan, Lin and Zhang, Yongle},
+      title = {CSnake: Detecting Self-Sustaining Cascading Failure via Causal Stitching of Fault Propagations},
+      year = {2026},
+      isbn = {9798400722127},
+      publisher = {Association for Computing Machinery},
+      address = {New York, NY, USA},
+      url = {https://doi.org/10.1145/3767295.3769373},
+      doi = {10.1145/3767295.3769373},
+      booktitle = {Proceedings of the 21st European Conference on Computer Systems},
+      pages = {1945–1963},
+      numpages = {19},
+      keywords = {distributed system, cascading failure, bug detection, fault injection, cloud computing},
+      location = {McEwan Hall/The University of Edinburgh, Edinburgh, Scotland UK},
+      series = {EUROSYS '26}
 }
 ```
