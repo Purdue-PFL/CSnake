@@ -5,6 +5,10 @@ This repository is an index to all the research artifacts of our EuroSys paper. 
 ## Table of Contents
 
 * [Artifact Evaluation Repo](https://github.com/Purdue-PFL/CSnake-AE) contains a proof-of-concept implementation of CSnake for the artifact evaluation process.
+* Assertion bypassed JUnit libraries: [4.13.2](https://github.com/Purdue-PFL/junit4-noassert/tree/4.13.2), [5.8.2](https://github.com/Purdue-PFL/junit5-noassert/tree/5.8.2), [5.10.1](https://github.com/Purdue-PFL/junit5-noassert/tree/5.10.1)
+* "Dummy" JUnit libraries that skip the test execution (for extracting internal JUnit test names): [4.13.2](https://github.com/Purdue-PFL/junit4-dummy), [5.10.1](https://github.com/Purdue-PFL/junit5-dummy/tree/5.10.1)
+* Updated [walautil](https://github.com/Purdue-PFL/walautil) for loop detection (forked from [cuplv/walautil](https://github.com/cuplv/walautil))
+* Modified [Byteman](https://github.com/Purdue-PFL/byteman-patch) supporting throwing arbitrary exceptions at any program location with enhanced bytecode location search
 
 ## Citation
 
